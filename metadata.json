@@ -1,0 +1,5 @@
+{
+  "name": "Solar Potential Dashboard",
+  "description": "Calculate solar energy potential by selecting roof or ground areas on an interactive map using PVGIS data.",
+  "requestFramePermissions": ["geolocation"]
+}
